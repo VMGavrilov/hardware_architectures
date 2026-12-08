@@ -6,7 +6,7 @@
 
 Компьютер в каждый момент выполняет программу. Программа - это последовательность команд, которая преобразует входные данные в результат. Команды и данные лежат в оперативной памяти (ОП). Команды выполняет процессор.
 
-![System bus](./screenshots/system_bus.png)
+![System bus](./screens/system_bus.png)
 
 *Связь процессора и ОП через системную шину: данные, адрес, управление.*
 
@@ -18,7 +18,7 @@
 
 Числа в ЭВМ хранятся в двоичной системе счисления. Форматы: со знаком, с фиксированной и плавающей точкой. Символы хранятся своими двоичными кодами. Двоичные векторы хранятся последовательностями битов (обычно беззнаковые целые).
 
-![Binary number](./screenshots/binary_number.png)
+![Binary number](./screens/binary_number.png)
 
 *Пример: 01101101 = +109. Старший бит - знак (0 - плюс, 1 - минус).*
 
@@ -28,7 +28,7 @@
 
 Команда - это приказ компьютеру выполнить операцию, например сложение двух чисел (операндов) из ОП. Формат команды: код операции, адрес первого операнда, адрес второго операнда.
 
-![Command format](./screenshots/command_format.png)
+![Command format](./screens/command_format.png)
 
 *Формат команды: КОП, адрес первого операнда, адрес второго операнда.*
 
@@ -40,7 +40,7 @@
 
 Пример - фрагмент системы команд микроконтроллера KM1816BE51.
 
-![Commands table](./screenshots/commands_table.png)
+![Commands table](./screens/commands_table.png)
 
 *Таблица арифметических команд: ADD, ADDC, DA, SUBB, INC, DEC, MUL, DIV.*
 
@@ -48,7 +48,7 @@
 
 ## 5. Аппаратное обеспечение
 
-![Hardware scheme](./screenshots/hardware_scheme.png)
+![Hardware scheme](./screens/hardware_scheme.png)
 
 *Структурная схема: процессор, ОП, шины адреса/данных/управления, регистры, АЛУ, УУиС.*
 
@@ -67,7 +67,7 @@
 
 ## 6. Работа с оперативной памятью
 
-![Memory scheme](./screenshots/memory_scheme.png)
+![Memory scheme](./screens/memory_scheme.png)
 
 *Схема ОП: РАОП, ОП, РСОП, сигналы ЧтОП и ЗпОП.*
 
@@ -81,7 +81,7 @@
 
 Рассмотрим двухадресную арифметическую (или логическую) команду.
 
-![Command format](./screenshots/command_format.png)
+![Command format](./screens/command_format.png)
 
 *Формат команды: КОП, адрес второго операнда.*
 
@@ -91,15 +91,15 @@
 2. y2: ЧтОП.
 3. y3: РК := ПортД.
 
-![Stage 1 step 1](./screenshots/stage1_step1.png)
+![Stage 1 step 1](./screens/stage1_step1.png)
 
 *Сигнал y1: ПортА := СчАК.*
 
-![Stage 1 step 2](./screenshots/stage1_step2.png)
+![Stage 1 step 2](./screens/stage1_step2.png)
 
 *Сигналы y1, y2: ЧтОП.*
 
-![Stage 1 step 3](./screenshots/stage1_step3.png)
+![Stage 1 step 3](./screens/stage1_step3.png)
 
 *Сигналы y1, y2, y3: РК := ПортД.*
 
@@ -111,15 +111,15 @@
 5. y2: ЧтОП.
 6. y5: Р1 := ПортД.
 
-![Stage 2.1 step 4](./screenshots/stage2_1_step4.png)
+![Stage 2.1 step 4](./screens/stage2_1_step4.png)
 
 *Сигнал y4: ПортА := A1.*
 
-![Stage 2.1 step 5](./screenshots/stage2_1_step5.png)
+![Stage 2.1 step 5](./screens/stage2_1_step5.png)
 
 *Сигналы y4, y2: ЧтОП.*
 
-![Stage 2.1 step 6](./screenshots/stage2_1_step6.png)
+![Stage 2.1 step 6](./screens/stage2_1_step6.png)
 
 *Сигналы y4, y2, y5: Р1 := ПортД.*
 
@@ -129,15 +129,15 @@
 8. y2: ЧтОП.
 9. y7: Р2 := ПортД.
 
-![Stage 2.2 step 7](./screenshots/stage2_2_step7.png)
+![Stage 2.2 step 7](./screens/stage2_2_step7.png)
 
 *Сигнал y6: ПортА := A2.*
 
-![Stage 2.2 step 8](./screenshots/stage2_2_step8.png)
+![Stage 2.2 step 8](./screens/stage2_2_step8.png)
 
 *Сигналы y6, y2: ЧтОП.*
 
-![Stage 2.2 step 9](./screenshots/stage2_2_step9.png)
+![Stage 2.2 step 9](./screens/stage2_2_step9.png)
 
 *Сигналы y6, y2, y7: Р2 := ПортД.*
 
@@ -145,7 +145,7 @@
 
 10. КОП -> DC -> xi -> УУиС -> yi -> АЛУ.
 
-![Stage 3](./screenshots/stage3.png)
+![Stage 3](./screens/stage3.png)
 
 *КОП расшифровывается на DC, УУиС выдает yiАЛУ, АЛУ выполняет микропрограмму, результат в Р1.*
 
@@ -155,15 +155,15 @@
 12. y4: ПортА := A1.
 13. y9: ЗпОП.
 
-![Stage 4 step 11](./screenshots/stage4_step11.png)
+![Stage 4 step 11](./screens/stage4_step11.png)
 
 *Сигнал y8: ПортД := Р1.*
 
-![Stage 4 step 12](./screenshots/stage4_step12.png)
+![Stage 4 step 12](./screens/stage4_step12.png)
 
 *Сигналы y8, y4: ПортА := A1.*
 
-![Stage 4 step 13](./screenshots/stage4_step13.png)
+![Stage 4 step 13](./screens/stage4_step13.png)
 
 *Сигналы y8, y4, y9: ЗпОП.*
 
@@ -171,15 +171,15 @@
 
 14. y10: СчАК := СчАК + L.
 
-![Stage 5](./screenshots/stage5.png)
+![Stage 5](./screens/stage5.png)
 
 *СчАК увеличивается на длину команды L.*
 
-![Simplified scheme](./screenshots/simplified_scheme.png)
+![Simplified scheme](./screens/simplified_scheme.png)
 
 *Упрощенная структурная схема процессора и ОП.*
 
-![CPU symbol](./screenshots/cpu_symbol.png)
+![CPU symbol](./screens/cpu_symbol.png)
 
 *УГО процессора: +5V, RESET, SET, CLC, GND, порты A, D, RD, WR, IN, OUT.*
 
@@ -195,51 +195,51 @@ y1, y2, y3, ...
 
 В СК - адрес текущей команды, в РК - предыдущая команда, в АЛУ - операнд и результат.
 
-![Example step 1](./screenshots/example_step1.png)
+![Example step 1](./screens/example_step1.png)
 
 *Шаг 1: процессор выставляет СчАК на шину адреса.*
 
-![Example step 2](./screenshots/example_step2.png)
+![Example step 2](./screens/example_step2.png)
 
 *Шаг 2: чтение команды из ОП в РК.*
 
-![Example step 3](./screenshots/example_step3.png)
+![Example step 3](./screens/example_step3.png)
 
 *Шаг 3: адрес первого операнда на шину адреса.*
 
-![Example step 4](./screenshots/example_step4.png)
+![Example step 4](./screens/example_step4.png)
 
 *Шаг 4: чтение первого операнда в Р1.*
 
-![Example step 5](./screenshots/example_step5.png)
+![Example step 5](./screens/example_step5.png)
 
 *Шаг 5: адрес второго операнда на шину адреса.*
 
-![Example step 6](./screenshots/example_step6.png)
+![Example step 6](./screens/example_step6.png)
 
 *Шаг 6: чтение второго операнда в Р2.*
 
-![Example step 7](./screenshots/example_step7.png)
+![Example step 7](./screens/example_step7.png)
 
 *Шаг 7: выполнение операции в АЛУ.*
 
-![Example step 8](./screenshots/example_step8.png)
+![Example step 8](./screens/example_step8.png)
 
 *Шаг 8: адрес первого операнда для записи.*
 
-![Example step 9](./screenshots/example_step9.png)
+![Example step 9](./screens/example_step9.png)
 
 *Шаг 9: запись результата в ОП.*
 
-![Example step 10](./screenshots/example_step10.png)
+![Example step 10](./screens/example_step10.png)
 
 *Шаг 10: продвижение СчАК на длину команды.*
 
-![Example step 11](./screenshots/example_step11.png)
+![Example step 11](./screens/example_step11.png)
 
 *Шаг 11: переход к следующей команде.*
 
-![Example step 12](./screenshots/example_step12.png)
+![Example step 12](./screens/example_step12.png)
 
 *Шаг 12: процесс повторяется.*
 
@@ -247,11 +247,11 @@ y1, y2, y3, ...
 
 ## 8. Детализация АЛУ
 
-![ALU general](./screenshots/alu_general.png)
+![ALU general](./screens/alu_general.png)
 
 *Общая схема АЛУ: операнд 1, операнд 2, управляющие сигналы, результат.*
 
-![ALU detailed](./screenshots/alu_detailed.png)
+![ALU detailed](./screens/alu_detailed.png)
 
 *АЛУ с ШАЛУ, Coder, РПР, РФ, сигналами y1...y12, ZАЛУ.*
 
@@ -273,11 +273,11 @@ Coder превращает унитарный код в позиционный: 
 - ШАЛУ(6)=1 - потеря значимости;
 - ШАЛУ(8)=1 - деление на ноль.
 
-![Control unit scheme](./screenshots/control_unit_scheme.png)
+![Control unit scheme](./screens/control_unit_scheme.png)
 
 *Схема УУиС: входы x1...xk, C, Set, Reset, ZАЛУ, выходы y1...y10, y1АЛУ...ykАЛУ.*
 
-![RPR and RF](./screenshots/rpr_rf_scheme.png)
+![RPR and RF](./screens/rpr_rf_scheme.png)
 
 *Схема с сигналами y11, y12: РПР, РФ.*
 
@@ -289,7 +289,7 @@ Coder превращает унитарный код в позиционный: 
 
 После арифметической команды СчАК продвигается на длину команды. Для перехода к произвольной команде служат команды перехода.
 
-![Jump algorithm](./screenshots/jump_algorithm.png)
+![Jump algorithm](./screens/jump_algorithm.png)
 
 *Алгоритм команды условного перехода по маске.*
 
@@ -301,11 +301,11 @@ Coder превращает унитарный код в позиционный: 
 - Если в М все единицы - безусловный переход.
 - Если признак результата совпадает с кодом в М - СчАК заменяется на адрес А.
 
-![Jump scheme](./screenshots/jump_scheme.png)
+![Jump scheme](./screens/jump_scheme.png)
 
 *Схема процессора для команды перехода: f1, f2, f3, f4, РПр, РК, СчАК, УУиС.*
 
-![X4 signal](./screenshots/x4_signal.png)
+![X4 signal](./screens/x4_signal.png)
 
 *Схема вычисления сигнала x4: РПр(0), РПр(1), DC, PK(8)...PK(11).*
 
@@ -315,7 +315,7 @@ Coder превращает унитарный код в позиционный: 
 
 Для поддержки прерываний в процессор введены регистр флагов (РФ) и указатель стека (УС).
 
-![Interrupt scheme](./screenshots/interrupt_scheme.png)
+![Interrupt scheme](./screens/interrupt_scheme.png)
 
 *Схема обработки прерывания: ОП, стек, ТВП, РФ, СК, УС, RETI.*
 
